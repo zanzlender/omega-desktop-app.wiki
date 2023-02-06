@@ -32,28 +32,28 @@
 ## Timovi i članovi
 * Tim 1:
   * Žan Žlender
-  * Helena Potočki
-  * Antonio Kunštek 
+  * H. Potočki
+  * A. Kunštek 
 
 * Tim 2:
-  * Nino Brežnjak
-  * Dominik Kavur
-  * Mateo Krajcer
+  * N. Brežnjak
+  * D. Kavur
+  * M. Krajcer
 
 * Tim 3:
-  * Ilija Vuk
-  * Vanja Mačković
-  * Luka Vuk
+  * I. Vuk
+  * V. Mačković
+  * L. Vuk
 
 * Tim 4:
-  * Neno Jolić
-  * Irena Peleš
-  * Domagoj Šebalj
+  * N. Jolić
+  * I. Peleš
+  * D. Šebalj
 
 * Tim 5:
-  - Stanko Dujaković
-  - Bruno Golubić
-  - Ivan Strnad
+  - S. Dujaković
+  - B. Golubić
+  - I. Strnad
 
 ## Zaduženja timova
 
