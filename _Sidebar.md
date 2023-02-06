@@ -1,0 +1,25 @@
+* [Home](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Home)
+  * [Sadržaj](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Home#sadržaj)
+  * [Timovi i članovi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Home#timovi-i-članovi)
+  * [Zaduženja timova](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Home#zaduženja-timova)
+
+* [Software requirements specification](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification)
+   * [1. Uvod](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#1-uvod)
+   * [2. Opis sustava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#2-opis-sustava)
+   * [3. Funkcionalni i nefunkcionalni zahtjevi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#3-funkcionalni-i-nefunkcionalni-zahtjevi)
+   * [4. Podatkovni zahtjevi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#4-podatkovni-zahtjevi)
+   * [5. Dodaci](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#5-dodaci)
+
+* [Software design specification](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification)
+  * [1. Uvod](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#1-uvod)
+  * [2. Arhitektura](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#2-arhitektura)
+  * [3. Baza podataka](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#3-baza-podataka)
+  * [4. Funkcionalni i nefunkcionalni zahtjevi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#4-funkcionalni-i-nefunkcionalni-zahtjevi)
+
+* [Korisnička dokumentacija](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Korisnička-dokumentacija)
+  * [1. Opis poduzeća](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Tehnička-dokumentacija#1-opis-poduzeća)  
+  * [2. Upute za korištenje](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Tehnička-dokumentacija#2-upute-za-korištenje)
+
+* [Integracija](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Integracija)
+  * [1. Upute za podešavanje razvojne i produkcijske okoline](#1-upute-za-podešavanje-razvojne-i-produkcijske-okoline)
+  * [2. Integracija](#2-integracija)
