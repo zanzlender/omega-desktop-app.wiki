@@ -1,9 +1,5 @@
 # Interna aplikacija za poduzeće O.S.
 
-[![O.S. logo](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Omega%20software%20logo%20sluzbeni.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Omega%20software%20logo%20sluzbeni.jpg)
-
-*Slika 1. Omega Software logo*
-
 ## OmegaBook
 **OmegaBook** je aplikacija za internu komunikaciju unutar poduzeća *Omega Software*.  Kroz jedan kanal komunikacije šalju se sve potrebne obavijesti vodstva poduzeća *Omega Software* prema zaposlenicima, kao i sve administrativne zadatke koje zaposlenici imaju u svome opsegu posla. Aplikacija omogučuje zadavanje početnih zadataka novim zaposlenicima kako bi se upoznali s poduzećem, načinom rada i organizacijskom kulturom u poduzeću. Također, omogućeno je zadavanje zadataka i zaduženja vezanih za dolazak novih zaposlenika i odlazak zaposlenika iz poduzeća.
 
