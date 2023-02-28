@@ -4,26 +4,26 @@
 **OmegaBook** je aplikacija za internu komunikaciju unutar poduzeća *O.S.*.  Kroz jedan kanal komunikacije šalju se sve potrebne obavijesti vodstva poduzeća *O.S.* prema zaposlenicima, kao i sve administrativne zadatke koje zaposlenici imaju u svome opsegu posla. Aplikacija omogučuje zadavanje početnih zadataka novim zaposlenicima kako bi se upoznali s poduzećem, načinom rada i organizacijskom kulturom u poduzeću. Također, omogućeno je zadavanje zadataka i zaduženja vezanih za dolazak novih zaposlenika i odlazak zaposlenika iz poduzeća.
 
 ## Sadržaj
-* [Home](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Home)
+* [Home](https://github.com/zanzlender/omega-desktop-app/wiki/Home)
   * [Sadržaj](#sadržaj)
   * [Timovi i članovi](#timovi-i-članovi)
   * [Zaduženja timova](#zaduženja-timova)
 
-* [Software requirements specification](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification)
-   - [1. Uvod](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#1-uvod)
-   - [2. Opis sustava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#2-opis-sustava)
-   - [3. Funkcionalni i nefunkcionalni zahtjevi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#3-funkcionalni-i-nefunkcionalni-zahtjevi)
-   - [4. Podatkovni zahtjevi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#4-podatkovni-zahtjevi)
-   - [5. Dodaci](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification#5-dodaci)
-* [Software design specification](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-requirements-specification)
-  * [1. Uvod](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#1-uvod)
-  * [2. Arhitektura](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#2-arhitektura)
-  * [3. Baza podataka](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#3-baza-podataka)
-  * [4. Funkcionalni i nefunkcionalni zahtjevi](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Software-design-specification#4-funkcionalni-i-nefunkcionalni-zahtjevi)
+* [Software requirements specification](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification)
+   - [1. Uvod](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification#1-uvod)
+   - [2. Opis sustava](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification#2-opis-sustava)
+   - [3. Funkcionalni i nefunkcionalni zahtjevi](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification#3-funkcionalni-i-nefunkcionalni-zahtjevi)
+   - [4. Podatkovni zahtjevi](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification#4-podatkovni-zahtjevi)
+   - [5. Dodaci](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification#5-dodaci)
+* [Software design specification](https://github.com/zanzlender/omega-desktop-app/wiki/Software-requirements-specification)
+  * [1. Uvod](https://github.com/zanzlender/omega-desktop-app/wiki/Software-design-specification#1-uvod)
+  * [2. Arhitektura](https://github.com/zanzlender/omega-desktop-app/wiki/Software-design-specification#2-arhitektura)
+  * [3. Baza podataka](https://github.com/zanzlender/omega-desktop-app/wiki/Software-design-specification#3-baza-podataka)
+  * [4. Funkcionalni i nefunkcionalni zahtjevi](https://github.com/zanzlender/omega-desktop-app/wiki/Software-design-specification#4-funkcionalni-i-nefunkcionalni-zahtjevi)
 
-* [Korisnička dokumentacija](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Korisnička-dokumentacija)
-  * [1. Opis poduzeća](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Tehnička-dokumentacija#1-opis-poduzeća)
-  * [2. Upute za korištenje](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Tehnička-dokumentacija#2-upute-za-korištenje)
+* [Korisnička dokumentacija](https://github.com/zanzlender/omega-desktop-app/wiki/Korisnička-dokumentacija)
+  * [1. Opis poduzeća](https://github.com/zanzlender/omega-desktop-app/wiki/Tehnička-dokumentacija#1-opis-poduzeća)
+  * [2. Upute za korištenje](https://github.com/zanzlender/omega-desktop-app/wiki/Tehnička-dokumentacija#2-upute-za-korištenje)
 
 ## Timovi i članovi
 * Tim 1:
@@ -63,7 +63,7 @@
     * Sastaviti programsko rješenje za osmišljeni način dodavanja korisnika u bazu podataka
     * Sastaviti programsko rješenje za osmišljeni način uređivanja/brisanja korisnika u bazi podataka
 
-[![Gantogram - Tim 1](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Gantogram%20-%20Tim%201.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Gantogram%20-%20Tim%201.png)
+[![Gantogram - Tim 1](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Gantogram%20-%20Tim%201.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Gantogram%20-%20Tim%201.png)
 *Slika 2. Gantogram za Tim 1*
   ***
 
