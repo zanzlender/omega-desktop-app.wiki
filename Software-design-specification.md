@@ -87,7 +87,7 @@ Ovo sučelje će služiti za prijavu korisnika poduzeća u sustav. Ako su podaci
 
 
 ## 2.2 Arhitektura sustava
-[![Arhitektura sustava OmegaBook](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Arhitektura.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Arhitektura.png)
+[![Arhitektura sustava OmegaBook](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Arhitektura.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Arhitektura.png)
 
 *Slika 1. Arhitektura sustava OmegaBook*
 
@@ -98,7 +98,7 @@ Središnji element sustava OmegaBook je stolna aplikacija, preko koje korisnici 
 # 3. Baza podataka
 Prvi korak u izrađivanju baze podataka jest analiziranje svih korisnika i objekata koji se mogu javljati unutar sustava. Prvenstveno, to su Korisnici koji će činiti zaposlenike unutar poduzeća koji će koristiti ovu aplikaciju. Svaki korisnik određen je šifrom, imenom, prezimenom, OIB-om, adresom, e-mailom i kontakt brojem. Dodatno svaki zaposlenik radi u nekom Odjelu i ima svoje određeno radno mjesto, odnosno poziciju, te ulogu koju poprima. Kako bi se mogli prijaviti u sustav potrebna im je lozinka, koja je zbog sigurnosnih razloga smještena u zasebnu tablicu. Iz navedenog opisa kreirali smo ERA model, koji možete vidjeti na slici 2.
 
-[![ERA model](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/ERA%20model.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/ERA%20model.png)
+[![ERA model](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/ERA%20model.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/ERA%20model.png)
 
 *Slika 2. ERA model aplikacije OmegaBook*
 
@@ -109,14 +109,14 @@ U ovom poglavlju detaljno će se razjasniti svi funkcionalni i nefunkcionalni za
 ## 4.1 Prijava
 Obrazac za prijavu pojavljuje se nakon kratkog učitavanja i prikaza zaslona za učitavanje. Korisnik unosi svoje podatke u tekstualne okvire Korisničko ime i Lozinka, te mora kliknuti na gumb **Prijavi se** kako bi se prijavio. Izvršava se provjera podataka u bazi podataka, u slučaju da su podaci pogrešno uneseni ispisuje se poruka „Krivi podaci“ i zahtijeva se ponovni upis, dok se u suprotnom provjerava uloga korisnika. Ovisno o ulozi otvara se početna stranica za Zaposlenika, odnosno Administratora. Navedeni koraci vizualizirani su dijagramom aktivnosti na slici 3. 
 
-[![Dijagram aktivnosti - prijava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20aktivnosti%20-%20prijava.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20aktivnosti%20-%20prijava.jpg)
+[![Dijagram aktivnosti - prijava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20aktivnosti%20-%20prijava.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20aktivnosti%20-%20prijava.jpg)
 
 *Slika 3. Dijagram aktivnosti - prijava*
 
 
 U programskom rješenju za aktivnost prijave potrebni podaci za prijavu su Korisničko ime i lozinka, kojima se jednoznačno određuje svaki korisnik. Podaci se prosljeđuju u metodu za provjeru podataka, koja pak vraća poruku o ispravnosti, odnosno neispravnosti podataka, kao što je prikazano na dijagramu toka podataka na slici 4.
 
-[![Dijagram toka podataka](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20korisnik.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20korisnik.png)
+[![Dijagram toka podataka](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20korisnik.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20korisnik.png)
 
 *Slika 4. Dijagram toka podataka - prijava*
 
@@ -124,7 +124,7 @@ U programskom rješenju za aktivnost prijave potrebni podaci za prijavu su Koris
 Na sljedećoj slici možemo vidjeti dijagram slijeda koji opisuje kako se odvija sam proces prijave u aplikaciju. Dakle, proces prijave započinje otvaranjem aplikacije nakon čega se otvara zaslon za prijavu. Tada korisnik unosi korisničko ime i lozinku te klikom na gumb Prijava aplikacija dohvaća podatke za prijavu iz baze podataka, odnosno provjerava nalaze li se uneseni podaci u bazi podataka. Nakon toga slijedi autentifikacija korisnika te slanje povratne informacije o tome da je korisnik prijavljen u sustav. Ako su uneseni podaci pogrešni, sustav će izbaciti poruku o pogrešnom unosu. Kada se korisnik prijavi u sustav, ovisno o njegovoj ulozi otvara mu se početni zaslon za korisnika ili administratora. 
 
 
-[![Dijagram slijeda - prijava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slijeda%20-%20prijava.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slijeda%20-%20prijava.jpg)
+[![Dijagram slijeda - prijava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slijeda%20-%20prijava.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slijeda%20-%20prijava.jpg)
 
 *Slika 5. Dijagram slijeda - prijava*
 
@@ -134,7 +134,7 @@ Na sljedećoj slici možemo vidjeti dijagram slijeda koji opisuje kako se odvija
 Administrator ima mogućnost unosa novih korisnika u bazu podataka, brisanje postojećeg korisnika iz baze podataka te mijenjanje podataka postojećeg korisnika. Kod prijave korisnika kao uloge administratora, njemu se otvara zaslon na kojem su mu ponuđene mogućnosti unosa, brisanja te mijenjanja podataka o korisnicima.
 
 
-[![Dijagram toka podataka - administriranje zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20admin.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20admin.png)
+[![Dijagram toka podataka - administriranje zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20admin.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20toka%20podataka%20-%20prijava%20admin.png)
 
 *Slika 6. Dijagram toka podataka - administriranje zaposlenika*
 
@@ -143,12 +143,12 @@ Administrator ima mogućnost unosa novih korisnika u bazu podataka, brisanje pos
 Klikom na unos korisnika otvara mu se obrazac za unos novih korisnika te administrator tada unosi podatke novog korisnika i sprema ga u bazu podataka. Prije nego što se podaci spreme u bazu podataka, sustav provjerava jesu li podaci ispravno uneseni, odnosno jesu li ispravno i potpuno uneseni. Ako su podaci nepotpuni ili neispravno uneseni, tada sustav izbacuje poruku o pogrešci i vraća administratora na obrazac za unos. To se događa tako dugo dokle god administrator ne unese potpuno ispravne i potpune podatke. Proces je jasnije opisan na slici 7 gdje možemo vidjeti dijagram aktivnosti i na slici 8 gdje je prikazan dijagram slijeda. 
 
 
-[![Dijagram aktivnosti - dodavanje zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20aktivnosti%20-%20dodavanje%20korisnika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20aktivnosti%20-%20dodavanje%20korisnika.jpg)
+[![Dijagram aktivnosti - dodavanje zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20aktivnosti%20-%20dodavanje%20korisnika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20aktivnosti%20-%20dodavanje%20korisnika.jpg)
 
 *Slika 7. Dijagram aktivnosti - dodavanje korisnika*
 
 
-[![Dijagram slijeda - unos korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slijeda%20-%20unos%20zaposlenika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slijeda%20-%20unos%20zaposlenika.jpg)
+[![Dijagram slijeda - unos korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slijeda%20-%20unos%20zaposlenika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slijeda%20-%20unos%20zaposlenika.jpg)
 
 *Slika 8. Dijagram slijeda - unos korisnika*
 
@@ -157,12 +157,12 @@ Klikom na unos korisnika otvara mu se obrazac za unos novih korisnika te adminis
 Ako administrator želi izbrisati korisnika iz baze podataka, otvara mu se sučelje za odabir korisnika te potom administrator prema nekom atributu ili ručno pronalazi korisnika te briše njegove podatke iz baze podataka. Pritom se javlja poruka da je brisanje korisnika uspješno. Ako administrator želi promijeniti neke od podataka korisnika, tada se klikom na pripadajući gumb otvara obrazac za mijenjanje podataka. Prilikom unosa novih podataka sustav provjerava ispravnost i potpunost podataka te javlja grešku ako dođe dopogrešnog unosa koja se javlja dokle god unos nije potpun i ispravan. Ova dva procesa možemo detaljnije vidjeti na slici 9 gdje je prikazan dijagram aktivnosti te na slici 10 gdje je prikazan dijagram slijeda za aktivnosti brisanja korisnika iz baze podataka te mijenjanju podataka o postojećem korisniku. 
 
 
-[![Dijagram aktivnosti - izmjena korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20aktivnosti%20-%20izmjena%20korisnika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20aktivnosti%20-%20izmjena%20korisnika.jpg)
+[![Dijagram aktivnosti - izmjena korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20aktivnosti%20-%20izmjena%20korisnika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20aktivnosti%20-%20izmjena%20korisnika.jpg)
 
 *Slika 9. Dijagram aktivnosti - izmjena korisnika*
 
 
-[![Dijagram slijeda - izmjena zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slijeda%20-%20izmjena%20zaposlenika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slijeda%20-%20izmjena%20zaposlenika.jpg)
+[![Dijagram slijeda - izmjena zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slijeda%20-%20izmjena%20zaposlenika.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slijeda%20-%20izmjena%20zaposlenika.jpg)
 
 *Slika 10. Dijagram slijeda - izmjena zaposlenika*
 
@@ -171,7 +171,7 @@ Ako administrator želi izbrisati korisnika iz baze podataka, otvara mu se suče
 Analizom slučajeva korištenja koji su prikazani na slici 11 možemo zaključiti da je Prijava u sustav zajednička objema ulogama, dakle i korisniku zaposleniku i administratoru. Administrator uz to ima mogućnost unosa novog korisnika odnosno registracije korisnika, brisanja korisnika te izmjene podataka o korisniku. 
 
 
-[![Dijagram slučajeva korištenja - sve](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20sve.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20sve.png)
+[![Dijagram slučajeva korištenja - sve](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20sve.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20sve.png)
 
 *Slika 11. Dijagram slučajeva korištenja - sve*
 
@@ -179,6 +179,6 @@ Analizom slučajeva korištenja koji su prikazani na slici 11 možemo zaključit
 Analizom slučajeva korištenja koji su detaljnije prikazani na slici 12 možemo vidjeti mogućnosti koje ima administrator: dodavanje novih, izmjena postojećih i brisanje korisnika. Tako dakle kada administrator odluči dodati novog zaposlenika, u bazi podataka se ažurira tablica zaposlenika i baza tada potvrđuje spremanje zaposlenika te sustav šalje poruku o uspješnom spremanju. Kada administrator želi izmijeniti postojećeg zaposlenika, isto tako se ažurira tablica te potvrđuje spremanje novih podataka. Kada administrator briše zaposlenika, tada se tablica isto tako ažurira te se brisanje potvrđuje. Možemo zaključiti da je svim aktivnostima zajednička aktivnost ažuriranje tablice s unesenim promjenama u bazi podataka. Ovisno o aktivnosti, sustav obavještava korisnika o povratnom rezultatu. 
 
 
-[![Dijagram slučajeva korištenja za administratora](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20administrator.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20administrator.png)
+[![Dijagram slučajeva korištenja za administratora](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20administrator.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja%20-%20administrator.png)
 
 *Slika 12. Dijagram slučajeva korištenja za administratora*
