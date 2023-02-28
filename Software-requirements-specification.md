@@ -65,7 +65,7 @@ Administracijski i korisnički dijelovi aplikacije imaju sljedeće module:
 ## 1.2 Arhitektura sustava
 Arhitektura ovog informacijskog sustava sastoji se od administratorske i korisničke desktop aplikacije te baze podataka koja pohranjuje sve podatke sustava, što je prikazano na slici 1.
 
-[![Arhitektura sustava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Arhitektura.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Arhitektura.png)
+[![Arhitektura sustava](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Arhitektura.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Arhitektura.png)
 
 *Slika 1. Arhitektura sustava OmegaBook*
 
@@ -169,7 +169,7 @@ Svi podaci su analogni podacima unesenim prilikom registracije.
 ## 4.2 ERA model podataka
 Pri izradi ERA modela, naveli smo ključni entitet: korisnik. Njemu se pridodaju entiteti: uloga, korisnički račun, radno mjesto i odjel. Prikaz ERA dijagrama nalazi se na slici ispod, a njegovo objašnjenje slijedi u nastavku.
 
-[![ERA dijagram moedla podataka](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/ERA%20model.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/ERA%20model.png)
+[![ERA dijagram moedla podataka](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/ERA%20model.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/ERA%20model.png)
 *Slika 2 - ERA dijagram modela podataka*
 
 ### 4.2.1 Opis entiteta ERA modela podataka
@@ -221,25 +221,25 @@ opis_radnog_mjesta | Kratak opis radnog mjesta, zaduženja i obveze radnika
 U ovom se poglavlju nalaze dodaci koji su poslužili kao dodatan izvor informacija potrebnih za izradu ovog dokumenta.
 
 ## 5.1 Prijava
-[![Početni zaslon – prijava korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Login%20zaslon.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Login%20zaslon.png)
+[![Početni zaslon – prijava korisnika](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Login%20zaslon.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Login%20zaslon.png)
 
 *Slika 3 - Početni zaslon - Prijava korisnika*
 
 Prvi zaslon nakon pokretanja aplikacije s kojim se korisnik susretne jest zaslon za prijavu. Ovdje se korisnik prijavljuje unosom svojih podataka odnosno podataka korisničkog računa – korisničkim imenom i tajnom lozinkom. U slučaju da korisnik ipak želi zatvoriti aplikaciju, može to učiniti klikom na „Exit“. Nakon što upiše ispravne podatke, otvara mu se novi zaslon odnosno početna stranica prikazana na Slici 3 koja se nalazi ispod ovog teksta. Ovisno o ulozi na računu preko kojeg se korisnik prijavio, na novom zaslonu, kao i na ostalima, vidjet će drugačije opcije i podatke. 
 
 
-[![Početna stranica aplikacije nakon prijave korisnika u sustav](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Po%C4%8Detni%20zaslon.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Po%C4%8Detni%20zaslon.png)
+[![Početna stranica aplikacije nakon prijave korisnika u sustav](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Po%C4%8Detni%20zaslon.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Po%C4%8Detni%20zaslon.png)
 
 *Slika 4 - Početna stranica aplikacije nakon prijave korisnika u sustav*
 
 ## 5.2 Administriranje korisnika
-[![Baza zaposlenika iz pogleda uloge Administrator](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Admin%20view%20-%20svi.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Admin%20view%20-%20svi.png)
+[![Baza zaposlenika iz pogleda uloge Administrator](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Admin%20view%20-%20svi.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Admin%20view%20-%20svi.png)
 
 *Slika 5 – Baza zaposlenika iz pogleda uloge Administrator*
 
 
 Na slici 4 vidimo pogled iz uloge Administrator gdje administrator vidi popis svih zaposlenika i njihovih podataka iz baze podataka. Kako administrator ima mogućnost dodavanja, brisanja i uređivanja zaposlenika odnosno podataka o zaposlenicima, na sljedećoj slici vidimo zaslon na kojem administrator može dodati zaposlenika u bazu. 
 
-[![Zaslon administratora za dodavanje ili brisanje zaposlenika iz sustava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Admin%20view%20-%20svi.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Admin%20view%20-%20svi.png)
+[![Zaslon administratora za dodavanje ili brisanje zaposlenika iz sustava](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Admin%20view%20-%20svi.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Admin%20view%20-%20svi.png)
 
 *Slika 6 – Zaslon administratora za dodavanje ili brisanje zaposlenika iz sustava*
