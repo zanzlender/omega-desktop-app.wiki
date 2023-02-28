@@ -1,6 +1,6 @@
-# Interna aplikacija za poduzeće Omega Software
+# Interna aplikacija za poduzeće O.S.
 
-[![Omega Software logo](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Omega%20software%20logo%20sluzbeni.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Omega%20software%20logo%20sluzbeni.jpg)
+[![O.S. logo](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Omega%20software%20logo%20sluzbeni.jpg)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Omega%20software%20logo%20sluzbeni.jpg)
 
 *Slika 1. Omega Software logo*
 
