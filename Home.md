@@ -1,7 +1,7 @@
 # Interna aplikacija za poduzeće O.S.
 
 ## OmegaBook
-**OmegaBook** je aplikacija za internu komunikaciju unutar poduzeća *Omega Software*.  Kroz jedan kanal komunikacije šalju se sve potrebne obavijesti vodstva poduzeća *Omega Software* prema zaposlenicima, kao i sve administrativne zadatke koje zaposlenici imaju u svome opsegu posla. Aplikacija omogučuje zadavanje početnih zadataka novim zaposlenicima kako bi se upoznali s poduzećem, načinom rada i organizacijskom kulturom u poduzeću. Također, omogućeno je zadavanje zadataka i zaduženja vezanih za dolazak novih zaposlenika i odlazak zaposlenika iz poduzeća.
+**OmegaBook** je aplikacija za internu komunikaciju unutar poduzeća *O.S.*.  Kroz jedan kanal komunikacije šalju se sve potrebne obavijesti vodstva poduzeća *O.S.* prema zaposlenicima, kao i sve administrativne zadatke koje zaposlenici imaju u svome opsegu posla. Aplikacija omogučuje zadavanje početnih zadataka novim zaposlenicima kako bi se upoznali s poduzećem, načinom rada i organizacijskom kulturom u poduzeću. Također, omogućeno je zadavanje zadataka i zaduženja vezanih za dolazak novih zaposlenika i odlazak zaposlenika iz poduzeća.
 
 ## Sadržaj
 * [Home](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/wiki/Home)
