@@ -47,7 +47,7 @@ Glavno okruženje u kojem je aplikacija izrađena je Microsoft Visual Studio 201
 ## 2.1 Početni zaslon
 Kod otvaranje aplikacije pojaviti će se sljedeći zaslon: (Slika 1.)
 
-[![Slika 1: Početni zaslon aplikacije](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD1%20-%20Loading.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD1%20-%20Loading.png)
+[![Slika 1: Početni zaslon aplikacije](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD1%20-%20Loading.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD1%20-%20Loading.png)
 
 *Slika 1: Početni zaslon aplikacije*
 
@@ -55,19 +55,19 @@ Tijekom trajanja ovog zaslona aplikacija provjera dostupnost baze podataka, odno
 
 Ako je spoj između baze podataka i aplikacije uspješan, aplikacija otvara obrazac za prijavu (Slika 2.)
 
-[![Slika 2. Obrazac za prijavu](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Login%20zaslon.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/Login%20zaslon.png)
+[![Slika 2. Obrazac za prijavu](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Login%20zaslon.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/Login%20zaslon.png)
 
 *Slika 2. Obrazac za prijavu*
 
 ## 2.2 Obrazac za prijavu
 Ako je spoj između baze podataka i aplikacije uspješan, otvara nam se obrazac za prijavu. U obrazac za prijavu zaposlenici odnosno korisnici aplikacije unose svoje korisničke podatke.
 
-[![Slika 3. Prijava - objašnjeno](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD3%20-%20Prijava%20obja%C5%A1njeno.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD3%20-%20Prijava%20obja%C5%A1njeno.png)
+[![Slika 3. Prijava - objašnjeno](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD3%20-%20Prijava%20obja%C5%A1njeno.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD3%20-%20Prijava%20obja%C5%A1njeno.png)
 
 *Slika 3. Prijava - objašnjeno*
 
 
-[![Slika 4 - Prikaži lozinku](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD4%20-%20Prikaz%20lozinke.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD4%20-%20Prikaz%20lozinke.png)
+[![Slika 4 - Prikaži lozinku](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD4%20-%20Prikaz%20lozinke.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD4%20-%20Prikaz%20lozinke.png)
 
 *Slika 4. Prikaži lozinku*
 
@@ -77,7 +77,7 @@ Pritiskom na tipku „Exit“ korisniku se javlja upit. Upit provjera je li kori
 
 Detaljan prikaz upita prikazan je na sljedećoj slici: (Slika 5.)
 
-[![Slika 5. Upit za izlaz iz programa](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD5%20-%20Prijava%20izlaz.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD5%20-%20Prijava%20izlaz.png)
+[![Slika 5. Upit za izlaz iz programa](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD5%20-%20Prijava%20izlaz.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD5%20-%20Prijava%20izlaz.png)
 
 *Slika 5. Upit za izlaz iz programa*
 
@@ -85,7 +85,7 @@ Detaljan prikaz upita prikazan je na sljedećoj slici: (Slika 5.)
 
 Pritiskom na tipku „Log In“ aplikacija provjera korisnikov unos. Ako je korisnik unio krive podatke, odnsno ako je unio podatke koje se ne nalaze u bazi podataka, aplikacija će javiti grešku „Neuspješna prijava.“ (Slika 6.).
 
-[![Slika 6. Neuspješna prijava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD6%20-%20Neuspje%C5%A1na%20prijav.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD6%20-%20Neuspje%C5%A1na%20prijav.png)
+[![Slika 6. Neuspješna prijava](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD6%20-%20Neuspje%C5%A1na%20prijav.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD6%20-%20Neuspje%C5%A1na%20prijav.png)
 
 *Slika 6. Neuspješna prijava*
 
@@ -95,7 +95,7 @@ Ako je korisnik unio podatke koje se nalaze u bazi podataka, onda mu se otvara g
 
 Izgled glavnog prozora ovisi o ulozi korisnika i izgleda kao na slici 7.
 
-[![Slika 7. Izgled glavnog prozora](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD7%20-%20Po%C4%8Detni%20zaslon.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD7%20-%20Po%C4%8Detni%20zaslon.png)
+[![Slika 7. Izgled glavnog prozora](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD7%20-%20Po%C4%8Detni%20zaslon.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD7%20-%20Po%C4%8Detni%20zaslon.png)
 
 *Slika 7. Izgled glavnog prozora*
 
@@ -108,12 +108,12 @@ Izgled glavnog prozora ovisi o ulozi korisnika i izgleda kao na slici 7.
 ## 2.3 Baza zaposlenika
 Jedino korisnici koji u bazi podataka imaju ulogu admina mogu pristupiti opciji „Baza zaposlenika“. U toj opciji se nalazi sve što je potrebno administratoru za rad s korisnicima koji su registrirani u aplikaciji i oni koji će tek biti registrirani. U opciji „Baza zaposlenika“ korisnik može vidjeti sve korisnike koji su registrirani, može dodati nove korisnike, može obrisati korisike te može izmjeniti unaprijed krive napisane korisnike. 
 
-[![Klik na bazu zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)
+[![Klik na bazu zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)
 
 *Slika 8. Klik na bazu zaposlenika*
 
 
-[![Baza zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)
+[![Baza zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD8%20-%20Klikn%20na%20Baza%20zaposlenika.png)
 
 *Slika 9. Baza zaposlenika*
 
@@ -121,18 +121,18 @@ Jedino korisnici koji u bazi podataka imaju ulogu admina mogu pristupiti opciji 
 ### 2.3.1 Brisanje korisnika iz Baze zaposlenika
 Odabirom retka u tablici zaposlenika, administrator može odabrati korisnika kojeg želi obrisati iz baze.
 
-[![Tablica zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD10%20-%20Baza%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD10%20-%20Baza%20zaposlenika.png)
+[![Tablica zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD10%20-%20Baza%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD10%20-%20Baza%20zaposlenika.png)
 
 *Slika 10. Tablica zaposlenika*
 
 Klikom na IDKorisnika ili bilo gdje drugdje odabiremo redak koji želimo izbrisati iz baze. Kliknimo na drugi redak IDKorisnika(2), što znači da želimo izbrisati Korisnik Korisnik iz baze podataka. Klikom na gumb „Obrisi Zaposlenika“ koji se nalazi na desnoj strani aplikacije odabiremo opciju kojom ćemo maknuti korisnika iz baze podataka.  Pritiskom na tipku, javlja nam se upit sigurnosti. Klikom na „Da“ brišemo korisnika i dobivamo povratnu informaciju da smo ga izbrisali, pritiskom na „Ne“ odustajemo od namjere brisanja korisnika.
 
-[![Upit sigurnosti](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD11%20-%20Upit%20sigurnosti.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD11%20-%20Upit%20sigurnosti.png)
+[![Upit sigurnosti](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD11%20-%20Upit%20sigurnosti.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD11%20-%20Upit%20sigurnosti.png)
 
 *Slika 11. Upit sigurnosti*
 
 
-[![Povratna informacija brisanja](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD12%20-%20Poruka%20o%20brisanju%20korisnika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD12%20-%20Poruka%20o%20brisanju%20korisnika.png)
+[![Povratna informacija brisanja](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD12%20-%20Poruka%20o%20brisanju%20korisnika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD12%20-%20Poruka%20o%20brisanju%20korisnika.png)
 
 *Slika 12. Povratna informacija brisanja*
 
@@ -140,7 +140,7 @@ Klikom na IDKorisnika ili bilo gdje drugdje odabiremo redak koji želimo izbrisa
 Nakon što smo korisnika obrisali, tablica se sama ažurira. U nekim slučajevima ćemo trebati kliknuti na „Osvjezi listu“ kako bi ažurirali podatke u tablici.
 
 
-[![Prikaz tablice nakon brisanja](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD13%20-%20Osvje%C5%BEavanje%20liste.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD13%20-%20Osvje%C5%BEavanje%20liste.png)
+[![Prikaz tablice nakon brisanja](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD13%20-%20Osvje%C5%BEavanje%20liste.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD13%20-%20Osvje%C5%BEavanje%20liste.png)
 
 *Slika 13. Prikaz tablice nakon brisanja*
 
@@ -149,14 +149,14 @@ Nakon što smo korisnika obrisali, tablica se sama ažurira. U nekim slučajevim
 Klikom na gumbić „Dodaj zaposlenika“ koji se nalazi na desnoj strani aplikacije. Otvara nam se skočni obrazac koji nam služi za dodavanje novog zaposlenika u bazi.
 
 
-[![Obrazac za dodavanje zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD14%20-%20Forma%20za%20dodavanje%20korisnika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD14%20-%20Forma%20za%20dodavanje%20korisnika.png)
+[![Obrazac za dodavanje zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD14%20-%20Forma%20za%20dodavanje%20korisnika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD14%20-%20Forma%20za%20dodavanje%20korisnika.png)
 
 *Slika 14. Obrazac za dodavanje zaposlenika*
 
 Ovdje je potrebno unijeti sve podatke vezanog za zaposlenika. Nakon što ste unijeli sve podatke, pritiskom na generiraj podatke će se za sljedeć korisnika generirati njegov ID, korisnicko ime i lozinka. 
 
 
-[![Generiraj podatke](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD15%20-%20Generiranje%20podataka.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD15%20-%20Generiranje%20podataka.png)
+[![Generiraj podatke](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD15%20-%20Generiranje%20podataka.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD15%20-%20Generiranje%20podataka.png)
 
 *Slika 15. Generiraj podatke*
 
@@ -164,7 +164,7 @@ Ovdje je potrebno unijeti sve podatke vezanog za zaposlenika. Nakon što ste uni
 Nakon što ste generirali podatke za zaposlenika, otvara vam se opcija dodaj zaposlenika kojom dodajete novog zaposlenika u bazu podataka. Nakon što se vratiti na pregled baze, OBAVEZNO osvjezite tablicu pritiskom na gumb „Osvježi“.
 
 
-[![Prikaz tablice nakon dodavanja zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD16%20-%20Prikaz%20tablice%20nakon%20dodavanja%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD16%20-%20Prikaz%20tablice%20nakon%20dodavanja%20zaposlenika.png)
+[![Prikaz tablice nakon dodavanja zaposlenika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD16%20-%20Prikaz%20tablice%20nakon%20dodavanja%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD16%20-%20Prikaz%20tablice%20nakon%20dodavanja%20zaposlenika.png)
 
 *Slika 16. Prikaz tablice nakon dodavanja zaposlenika*
 
@@ -173,7 +173,7 @@ Nakon što ste generirali podatke za zaposlenika, otvara vam se opcija dodaj zap
 Odabirom korisnika u tablici i pritiskom na gumb „Izmjeni zaposlenika“ koji se nalazi na desnoj strani otvaramo novi skočni obrazac u kojem možemo promjeniti podatke vezane za odabranog korisnika. 
 
 
-[![Obrazac za izmjenu korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD17%20-%20Izmjena%20podatak%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD17%20-%20Izmjena%20podatak%20zaposlenika.png)
+[![Obrazac za izmjenu korisnika](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD17%20-%20Izmjena%20podatak%20zaposlenika.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD17%20-%20Izmjena%20podatak%20zaposlenika.png)
 
 *Slika 17. Obrazac za izmjenu korisnika*
 
@@ -181,7 +181,7 @@ Odabirom korisnika u tablici i pritiskom na gumb „Izmjeni zaposlenika“ koji 
 U ovom prozoru možemo promjeniti podatke vezane za odabranog korisnika. Klikom na spremi promjene pohranjujemo izmjene, klikom na odustani, odustajemo od izmjena koje smo unijeli.
 
 
-[![Promijenjen korisnik](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD18%20-%20Izmijenjen%20korisnik.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/master/Documentation/TD18%20-%20Izmijenjen%20korisnik.png)
+[![Promijenjen korisnik](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD18%20-%20Izmijenjen%20korisnik.png)](https://github.com/foivz/r20--hpotocki-akunstek-zzlender/blob/main/Documentation/TD18%20-%20Izmijenjen%20korisnik.png)
 
 *Slika 18. Promijenjen korisnik*
 
