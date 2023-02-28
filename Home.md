@@ -63,7 +63,7 @@
     * Sastaviti programsko rješenje za osmišljeni način dodavanja korisnika u bazu podataka
     * Sastaviti programsko rješenje za osmišljeni način uređivanja/brisanja korisnika u bazi podataka
 
-[![Gantogram - Tim 1](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Gantogram%20-%20Tim%201.png)](https://github.com/zanzlender/omega-desktop-app/blob/master/Documentation/Gantogram%20-%20Tim%201.png)
+[![Gantogram - Tim 1](https://github.com/zanzlender/omega-desktop-app/blob/main/Documentation/Gantogram%20-%20Tim%201.png)](https://github.com/zanzlender/omega-desktop-app/blob/main/Documentation/Gantogram%20-%20Tim%201.png)
 *Slika 2. Gantogram za Tim 1*
   ***
 
